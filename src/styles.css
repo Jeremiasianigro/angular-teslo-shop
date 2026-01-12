@@ -1,0 +1,29 @@
+/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+ @plugin "daisyui" {
+   themes: light --default, dark --prefersdark, cupcake, dracula, sunset, night;
+ }
+@font-face {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+  src: url("/assets/font/Montserrat/Montserrat-Medium.ttf") format("truetype");
+}
+@theme {
+  --font-montserrat: "Montserrat";
+}
+
+
+@theme {
+  --animate-fade-in-scale: fade-in-scale 0.3s ease-out;
+  @keyframes fade-in-scale {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+}
+
